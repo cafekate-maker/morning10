@@ -17,7 +17,7 @@
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="모닝텐 잉글리시 — 출근 전 10분, 오늘 회의에서 바로 쓰는 한 문장">
 <meta property="og:description" content="회의·공식 석상에서 영어를 수준 높게 구사하고 싶은 분을 위한 직장인 아침 10분 영어 7일 파일럿(1/5~1/11 예정): 9,900원 보증금, 7일 중 5일 이상 인증 시 전액 환급. 매일 핵심 3문장 + 응용 2문장(선택), 3분 미션, 핵심 표현 피드백. 이후 희망자만 월 29,000원, 자동결제 아님.">
-<meta property="og:url" content="https://cafekate-maker.github.io/morning10/">
+<meta property="og:url" content="https://games.mycaremetry.com/morning10/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="모닝텐 잉글리시 — 출근 전 10분, 오늘 회의에서 바로 쓰는 한 문장">
 <meta name="twitter:description" content="회의·공식 석상에서 영어를 수준 높게 구사하고 싶은 분을 위한 직장인 아침 10분 영어 7일 파일럿(1/5~1/11 예정): 9,900원 보증금, 7일 중 5일 이상 인증 시 전액 환급. 매일 핵심 3문장 + 응용 2문장(선택), 3분 미션, 핵심 표현 피드백. 이후 희망자만 월 29,000원, 자동결제 아님.">
@@ -546,6 +546,13 @@
     cursor:pointer;transition:transform .12s ease-out;
   }
   .cta-btn:active{transform:scale(.98);}
+  .cta-sub{
+    display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;
+    background:var(--fill);color:var(--ink);border:0;border-radius:var(--r-part);
+    font-size:15px;font-weight:800;text-align:center;text-decoration:none;padding:12px 16px;margin-top:8px;
+    transition:transform .12s ease-out;
+  }
+  .cta-sub:active{transform:scale(.98);}
   .cta-panel{
     margin-top:12px;background:var(--fill);border-radius:var(--r-part);padding:14px;
     display:flex;flex-direction:column;gap:8px;min-width:0;
@@ -765,7 +772,9 @@
               <span>7일 파일럿 후 계속하실 분만. 자동결제 아님 · 카드 등록 없음.</span>
             </div>
           </div>
-          <p class="small">신청 링크(1:1 오픈채팅) 연결 준비 중 — 1:1 오픈채팅 안내 예정입니다.</p>
+          <a class="cta-btn" href="https://open.kakao.com/o/piCHu82i" target="_blank" rel="noopener noreferrer">1:1 오픈채팅으로 파일럿 신청하기</a>
+          <p class="small">직무 한 줄(예: 기획 / 영업 / 개발)만 남겨 주시면 신청 절차와 보증금 안내를 드려요.</p>
+          <p class="fine">참가 보증금(9,900원) 입금 안내는 1:1 오픈채팅에서 개별 전달드리며, 공개 페이지에서는 결제·개인정보를 받지 않습니다.</p>
         </div>
 
         <div class="price-grid">
@@ -841,17 +850,18 @@
 
       <section class="about-sec cta-sec" aria-labelledby="about-cta">
         <h2 class="about-h2" id="about-cta">첫 10명 파일럿, 함께해요</h2>
-        <p class="about-p">아래 버튼을 누르면 파일럿 신청 안내와 이 페이지를 소개하는 문구가 열립니다.</p>
-        <button type="button" class="cta-btn" id="pilotGuideBtn" aria-expanded="false" aria-controls="pilotGuidePanel">첫 10명 파일럿 신청 안내 보기</button>
+        <p class="about-p">1:1 오픈채팅으로 <b>직무 한 줄(예: 기획 / 영업 / 개발)</b>을 남겨 주시면 신청 절차와 보증금 안내를 드려요. 아래에서 이 페이지를 소개하는 문구를 복사해 카톡·링크드인에 공유하실 수도 있습니다.</p>
+        <a class="cta-btn" href="https://open.kakao.com/o/piCHu82i" target="_blank" rel="noopener noreferrer">1:1 오픈채팅으로 신청하기</a>
+        <button type="button" class="cta-sub" id="pilotGuideBtn" aria-expanded="false" aria-controls="pilotGuidePanel">공유용 소개 문구 보기</button>
         <div class="cta-panel" id="pilotGuidePanel" hidden>
-          <p class="cta-panel-lead">첫 10명 파일럿(1/5(화) ~ 1/11(월) 7일 예정 · 9,900원 보증금 · 7일 중 5일 이상 인증 시 전액 환급 · 이후 희망자만 월 29,000원, 자동결제 아님) 신청 링크(1:1 오픈채팅) 연결 준비 중입니다.</p>
+          <p class="cta-panel-lead">첫 10명 파일럿(1/5(화) ~ 1/11(월) 7일 예정 · 9,900원 보증금 · 7일 중 5일 이상 인증 시 전액 환급 · 이후 희망자만 월 29,000원, 자동결제 아님). 참가 보증금(9,900원) 입금 안내는 1:1 오픈채팅에서 개별 전달드리며, 공개 페이지에서는 결제·개인정보를 받지 않습니다.</p>
           <p class="copy-label">이런 분께 추천해요</p>
           <ul class="target-list">
             <li>회의나 공식 석상에서 영어를 수준 높게 구사하고 싶은 분</li>
             <li>비슷한 표현이지만 영어 뉘앙스를 좀 더 알고 싶은 분</li>
             <li>아침 출근 시간을 조금 유용하게 활용하고 싶은 분</li>
           </ul>
-          <p class="small">신청 링크가 열리기 전까지는 이 페이지를 휴대폰 홈 화면에 추가해 두고, 아래 소개 문구를 카톡·링크드인에 복사해 공유해 주세요. 지금은 신청·결제·개인정보 입력을 받지 않습니다.</p>
+          <p class="small">이 페이지를 휴대폰 홈 화면에 추가해 두고, 아래 소개 문구를 카톡·링크드인에 복사해 공유해 주셔도 좋아요. 신청은 위의 1:1 오픈채팅 링크에서 받습니다.</p>
           <label class="copy-label" for="shareCopy">소개 문구</label>
           <textarea class="copy-text" id="shareCopy" rows="11" readonly>모닝텐 잉글리시 — 출근 전 10분, 오늘 회의에서 바로 쓰는 한 문장.
 이런 분께 추천해요.
@@ -861,16 +871,17 @@
 
 직장인 아침 영어 7일 파일럿 (1/5(화) ~ 1/11(월) 예정) · 핵심 21문장 + 실전 응용 14문장
 (선착순 10명 · 9,900원 보증금 · 7일 중 5일 이상 인증 시 종료 후 3영업일 내 전액 환급 · 이후 희망자만 월 29,000원, 자동결제 아님)
-https://cafekate-maker.github.io/morning10/</textarea>
+https://games.mycaremetry.com/morning10/
+신청(1:1 오픈채팅): https://open.kakao.com/o/piCHu82i</textarea>
           <button type="button" class="copy-btn" id="copyShareBtn">소개 문구 복사하기</button>
           <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
         </div>
-        <p class="fine">※ 이 앱은 출시 전 데모입니다. 아직 신청 폼·결제는 없고, 가상의 신청·후기는 넣지 않았습니다.</p>
+        <p class="fine">※ 공개 페이지에서는 결제·개인정보를 직접 받지 않으며, 참가 보증금(9,900원) 입금 안내는 1:1 오픈채팅에서 개별 전달드립니다. 실제 수강생 후기·성과 수치는 아직 없으며, 가상의 후기를 넣지 않았습니다.</p>
       </section>
 
       <footer class="about-foot">
-        <p class="fine">이 페이지는 출시 전 데모입니다. 실제 수강생 후기·성과 수치는 아직 없으며, 가상의 후기를 넣지 않았습니다. 피드백은 AI 초안을 운영자가 검수해 제공하며, 원어민 수준·유창성을 보장하지 않습니다.</p>
-        <p class="fine">문의: 1:1 오픈채팅 안내 예정입니다. · 작성 2026-12-26</p>
+        <p class="fine">모닝텐 잉글리시 7일 파일럿 안내 페이지입니다. 실제 수강생 후기·성과 수치는 아직 없으며, 가상의 후기를 넣지 않았습니다. 피드백은 AI 초안을 운영자가 검수해 제공하며, 원어민 수준·유창성을 보장하지 않습니다.</p>
+        <p class="fine">문의 · 신청: 1:1 오픈채팅 <a href="https://open.kakao.com/o/piCHu82i" target="_blank" rel="noopener noreferrer">https://open.kakao.com/o/piCHu82i</a> · 작성 2026-12-26</p>
       </footer>
     </div>
   </section>
