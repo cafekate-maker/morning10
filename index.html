@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F6ECDD" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#11141B" media="(prefers-color-scheme: dark)">
-<meta name="description" content="출근 전 10분, 오늘 회의에서 바로 쓰는 한 문장 — 모닝텐 잉글리시 7일 아침 영어: 오늘의 3분 미션, 회의 상황 퀴즈, 파일럿 안내.">
+<meta name="description" content="출근 전 10분, 오늘 회의에서 바로 쓰는 한 문장 — 모닝텐 잉글리시 7일 아침 영어: 핵심 21문장 + 응용 14문장, 오늘의 3분 미션, 회의 상황 퀴즈, 파일럿 안내.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -16,11 +16,11 @@
 <meta property="og:site_name" content="모닝텐 잉글리시">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="모닝텐 잉글리시 — 출근 전 10분, 오늘 회의에서 바로 쓰는 한 문장">
-<meta property="og:description" content="직장인 아침 10분 영어 7일 파일럿: 매일 문장 3개, 3분 미션, 핵심 표현 피드백. 무료 체험 후 희망자만 월 29,000원, 자동결제 아님.">
+<meta property="og:description" content="직장인 아침 10분 영어 7일 파일럿: 매일 핵심 문장 3개 + 응용 2개(선택), 3분 미션, 핵심 표현 피드백. 핵심 21문장 + 실전 응용 14문장. 무료 체험 후 희망자만 월 29,000원, 자동결제 아님.">
 <meta property="og:url" content="https://cafekate-maker.github.io/morning10/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="모닝텐 잉글리시 — 출근 전 10분, 오늘 회의에서 바로 쓰는 한 문장">
-<meta name="twitter:description" content="직장인 아침 10분 영어 7일 파일럿: 매일 문장 3개, 3분 미션, 핵심 표현 피드백. 무료 체험 후 희망자만 월 29,000원, 자동결제 아님.">
+<meta name="twitter:description" content="직장인 아침 10분 영어 7일 파일럿: 매일 핵심 문장 3개 + 응용 2개(선택), 3분 미션, 핵심 표현 피드백. 핵심 21문장 + 실전 응용 14문장. 무료 체험 후 희망자만 월 29,000원, 자동결제 아님.">
 <title>모닝텐 잉글리시</title>
 <style>
   /* ────────────────────────────────────────────────────────────────
@@ -270,6 +270,28 @@
   .listen-btn svg{width:18px;height:18px;}
   .listen-btn.is-speaking{background:var(--key);color:var(--on-key);}
   .listen-off{font-size:12.5px;color:var(--quiet);line-height:1.5;}
+
+  /* 실전 응용 2개 (선택) — 핵심 3개 아래, 접힌 채로 시작 */
+  .pattern-ctx{
+    flex:none;font-size:11.5px;font-weight:800;line-height:1.5;white-space:nowrap;
+    background:var(--soft-accent);color:var(--accent-ink);border-radius:999px;padding:2px 8px;
+  }
+  .pattern-extra .pattern-en{font-size:15px;}
+  .extras-block{padding:0;overflow:hidden;border:1.5px dashed var(--fill-strong);}
+  .extras-toggle{
+    width:100%;min-height:58px;display:flex;align-items:center;gap:10px;text-align:left;
+    background:none;border:0;padding:13px 16px;color:var(--ink);
+    transition:transform .12s ease-out;
+  }
+  .extras-toggle:active{transform:scale(.99);}
+  .extras-toggle-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;}
+  .extras-title{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-family:var(--font-display);font-size:17px;font-weight:800;letter-spacing:-0.01em;line-height:1.3;color:var(--ink);}
+  .extras-pill{font-family:var(--font-read);font-size:11.5px;font-weight:700;letter-spacing:0;color:var(--accent-ink);background:var(--soft-accent);border-radius:999px;padding:2px 8px;line-height:1.5;}
+  .extras-sub{font-size:12.5px;font-weight:500;color:var(--quiet);line-height:1.45;}
+  .extras-block.is-open .chev{transform:rotate(180deg);}
+  .extras-panel{padding:0 16px 16px;}
+  .extras-note{font-size:12.5px;color:var(--quiet);line-height:1.55;margin-bottom:10px;}
+  .extras-panel .patterns{margin-top:0;}
 
   .extra{margin-top:12px;display:flex;flex-direction:column;gap:8px;background:var(--fill);border-radius:var(--r-part);padding:12px 13px;}
   .extra-row{display:flex;gap:8px;font-size:13px;line-height:1.6;color:var(--ink);}
@@ -568,6 +590,8 @@
     .brand-sub{display:none;}
     .brand-name{font-size:17px;}
     .block{padding:14px;}
+    .extras-toggle{padding:12px 14px;}
+    .extras-panel{padding:0 14px 14px;}
     .stamp{width:104px;height:104px;}
     .stamp-word{font-size:28px;}
     .stamp-top,.stamp-day{font-size:8.5px;}
@@ -651,8 +675,8 @@
       <header class="about-hero">
         <p class="hero-kicker">직장인 아침 10분 · 7일 파일럿 10명 모집 (가칭)</p>
         <h2 class="hero-title">출근 전 10분,<br><em>오늘 회의에서 바로 쓰는 한 문장</em></h2>
-        <p class="lead">회의에서 할 말이 안 나와 <b>“I think…”</b>만 반복했다면. 매일 아침 문장 3개, 3분 미션, 그리고 <b>핵심 표현 3개 + 더 자연스러운 대안</b> 피드백. 목표는 7일 뒤 회의에서 쓰는 문장 21개를 내 입으로 말해 보는 것입니다.</p>
-        <div class="hero-facts"><span>1일 10분</span><span>7일 · 회의 문장 21개</span><span>매일 발송·체크인</span></div>
+        <p class="lead">회의에서 할 말이 안 나와 <b>“I think…”</b>만 반복했다면. 매일 아침 핵심 문장 3개 + 선택 응용 2개, 3분 미션, 그리고 <b>핵심 표현 3개 + 더 자연스러운 대안</b> 피드백. 목표는 7일 뒤 회의에서 쓰는 <b>핵심 21문장 + 응용 14문장, 총 35문장</b>을 내 입으로 말해 보는 것입니다.</p>
+        <div class="hero-facts"><span>1일 10분</span><span>7일 · 핵심 21 + 응용 14문장</span><span>매일 발송·체크인</span></div>
       </header>
 
       <section class="about-sec" aria-labelledby="about-target">
@@ -696,7 +720,7 @@
               <tr>
                 <td>오늘의 목표</td>
                 <td>꾸준히 오래 하기</td>
-                <td class="us"><b>오늘 회의에서 한 문장은 말하기</b><br>7일 동안 문장 21개</td>
+                <td class="us"><b>오늘 회의에서 한 문장은 말하기</b><br>7일 동안 핵심 21문장 + 응용 14문장</td>
               </tr>
             </tbody>
           </table>
@@ -706,7 +730,7 @@
 
       <section class="about-sec" aria-labelledby="about-cur">
         <h2 class="about-h2" id="about-cur">7일 커리큘럼</h2>
-        <p class="about-p">하루 1상황 · 3문장 · 3분 미션. 누르면 ‘오늘 10분’ 탭에서 그 날을 엽니다.</p>
+        <p class="about-p">하루 1상황 · 핵심 3문장 + 응용 2개(선택) · 3분 미션. 누르면 ‘오늘 10분’ 탭에서 그 날을 엽니다.</p>
         <div class="cur-list" id="aboutCurriculum"></div>
       </section>
 
@@ -736,7 +760,7 @@
             <div class="price-label">월 구독 · 4주</div>
             <div class="price-amount">월 29,000<span>원 · 셀프</span></div>
             <ul class="price-list">
-              <li>매일 아침(선택한 시간대) 회의 문장 3개 발송</li>
+              <li>매일 아침(선택한 시간대) 회의 문장 핵심 3개 + 응용 2개(선택) 발송</li>
               <li>20~30초 녹음(또는 텍스트) 미션 + 제출 마감·리마인드 1회</li>
               <li>핵심 표현 3개 + 더 자연스러운 대안 피드백 (AI 초안·운영자 검수)</li>
               <li>주간 리뷰: 내가 실제로 쓴 메일·회의 1개로 응용 미션</li>
@@ -767,7 +791,7 @@
           </details>
           <details class="qa">
             <summary><span>원어민 수준이나 유창성이 보장되나요?</span><svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 7.5l5.5 5.5 5.5-5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
-            <div class="qa-a"><p>보장하지 않습니다. 7일 동안의 목표는 “회의에서 바로 쓰는 문장 21개를 입에 붙이고, 20~30초 안에 말로 내보내는 것”입니다. 영어 실력 전체가 바뀐다는 약속은 드리지 않습니다.</p></div>
+            <div class="qa-a"><p>보장하지 않습니다. 7일 동안의 목표는 “회의에서 바로 쓰는 핵심 21문장과 선택 응용 14문장(총 35문장)을 입에 붙이고, 20~30초 안에 말로 내보내는 것”입니다. 영어 실력 전체가 바뀐다는 약속은 드리지 않습니다.</p></div>
           </details>
           <details class="qa">
             <summary><span>환불 기준이 어떻게 되나요?</span><svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M4.5 7.5l5.5 5.5 5.5-5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary>
@@ -811,7 +835,8 @@
           <p class="small">신청 링크가 열리기 전까지는 이 페이지를 휴대폰 홈 화면에 추가해 두고, 아래 소개 문구를 카톡·링크드인에 복사해 공유해 주세요. 지금은 신청·결제·개인정보 입력을 받지 않습니다.</p>
           <label class="copy-label" for="shareCopy">소개 문구</label>
           <textarea class="copy-text" id="shareCopy" rows="4" readonly>모닝텐 잉글리시 — 출근 전 10분, 오늘 회의에서 바로 쓰는 한 문장.
-직장인 아침 영어 7일 파일럿(선착순 10명 · 무료 체험 후 희망자만 월 29,000원, 자동결제 아님)
+직장인 아침 영어 7일 파일럿 · 핵심 21문장 + 실전 응용 14문장
+(선착순 10명 · 무료 체험 후 희망자만 월 29,000원, 자동결제 아님)
 https://cafekate-maker.github.io/morning10/</textarea>
           <button type="button" class="copy-btn" id="copyShareBtn">소개 문구 복사하기</button>
           <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
@@ -919,6 +944,10 @@ https://cafekate-maker.github.io/morning10/</textarea>
         { en: "From my side, ...", ko: "제 쪽에서는…", nuance: "내 담당 범위에서 말할 때. ⚠️ From my position(직급 느낌)보다 자연스러움", ex: "From my side, the timeline is a bit tight." },
         { en: "Just to add to that, ...", ko: "덧붙이자면…", nuance: "앞사람 말에 보태기", ex: "Just to add to that, we already have the data from last month." }
       ],
+      extras: [
+        { ctx: "슬랙", en: "Quick thought on this — ...", ko: "이 건에 대해 한마디만 얹자면…", nuance: "슬랙·채팅에서 가볍게 의견 보태기. 말로 할 때도 Quick thought on this, …처럼 뒤에 생각을 붙여요.", ex: "Quick thought on this — do we have the budget for another round of testing?" },
+        { ctx: "영업", en: "One thing I’d flag here is ...", ko: "여기서 하나 짚고 싶은 건…", nuance: "고객·영업 미팅에서 우려를 부드럽게 올리기. flag = 짚어 알리다", ex: "One thing I’d flag here is the tight deadline for their launch." }
+      ],
       bonus: "That makes sense, and ... (동의 + 보태기) · From a marketing perspective, ... (부서·관점 붙이기)",
       mistakes: "❌ Can I say one word? / I have one word. → 한국어 “한마디” 직역. ✅ Can I add something here?",
       steps: [
@@ -946,6 +975,10 @@ https://cafekate-maker.github.io/morning10/</textarea>
         { en: "I see your point, but I’m not sure that works for us.", ko: "무슨 말씀인지 알겠지만, 우리한테는 아닐 것 같아요", nuance: "인정 → 부드러운 반대의 기본", ex: "I see your point, but I’m not sure that works for us." },
         { en: "I’m a little concerned about ...", ko: "…가 조금 우려돼요", nuance: "I’m worried about보다 부드러움", ex: "I’m a little concerned about the deadline." },
         { en: "Would it make more sense to ...?", ko: "…하는 게 더 낫지 않을까요?", nuance: "제안형 반박 — to 뒤에 동사원형", ex: "Would it make more sense to test it with a small group first?" }
+      ],
+      extras: [
+        { ctx: "이메일", en: "Correct me if I’m wrong, but ...", ko: "제가 잘못 알고 있을 수도 있지만…", nuance: "이메일에서 반대 의견의 문을 여는 부드러운 시작. 상대를 세우지 않고 확인 질문으로 반박해요.", ex: "Correct me if I’m wrong, but I think the client already approved this." },
+        { ctx: "임원 보고", en: "I’d lean toward ...", ko: "저는 …쪽에 무게가 실려요", nuance: "밀어붙이지 않고 내 의견의 기울기만 말할 때. toward 뒤에는 명사나 -ing", ex: "I’d lean toward launching next week and fixing it in the next release." }
       ],
       bonus: "That’s a fair point. Still, ... (인정 + 반박) · I see it a bit differently. (정중한 반대 시작)",
       mistakes: "❌ I don’t agree. / I oppose that. → 회의에서는 공격적으로 들림. ✅ I see your point, but ... / I see it a bit differently. · ❌ Can you explain more? → ✅ Could you walk me through that?",
@@ -975,6 +1008,10 @@ https://cafekate-maker.github.io/morning10/</textarea>
         { en: "Could we move the deadline to Friday?", ko: "마감을 금요일로 옮길 수 있을까요?", nuance: "push it back = 뒤로 미루다", ex: "Could we push it back to next week?" },
         { en: "Let me check my calendar and get back to you by end of day.", ko: "캘린더 확인하고 오늘 안으로 회신드릴게요", nuance: "확인 후 회신 약속", ex: "Let me check my calendar and get back to you by EOD." }
       ],
+      extras: [
+        { ctx: "이메일", en: "I’m afraid I have a conflict at that time.", ko: "죄송하지만 그 시간엔 다른 일정이 있어요", nuance: "캘린더가 겹칠 때 정중하게 알리기. I’m afraid가 완곡어 역할을 해요.", ex: "I’m afraid I have a conflict at 3 — could we do 4 instead?" },
+        { ctx: "슬랙", en: "Can we push our call back by 30 minutes?", ko: "통화 30분만 늦출 수 있을까요?", nuance: "push back by + 시간 = 그만큼 미루기. push back to Friday = 금요일로 미루기", ex: "Can we push our call back by 30 minutes? Something just came up." }
+      ],
       bonus: "Does 2 p.m. work on your end? · I’m booked until 4. (4시까지 일정이 차 있어요) · What time works best for you?",
       mistakes: "⚠️ by Friday(금요일까지 마감) vs until Friday(금요일까지 계속) — 마감에는 반드시 by. · ❌ Can you adjust the time? → ✅ Would Thursday at 3 work for you?",
       steps: [
@@ -1002,6 +1039,10 @@ https://cafekate-maker.github.io/morning10/</textarea>
         { en: "Just to recap, ...", ko: "정리하자면…", nuance: "요약 시작의 기본", ex: "Just to recap, the client wants the draft by Friday." },
         { en: "The key takeaway is that ...", ko: "핵심은 …라는 것", nuance: "The main point is that도 가능", ex: "The key takeaway is that we need more budget." },
         { en: "They’re asking us to ...", ko: "그쪽에서 우리보고 …해 달라고 함", nuance: "요청 사항 전달", ex: "They’re asking us to share the numbers by Wednesday." }
+      ],
+      extras: [
+        { ctx: "임원 보고", en: "Bottom line: ...", ko: "결론만 말하면…", nuance: "바쁜 상사에게 결론부터. 보고·이메일 첫 줄에 한 줄 요약으로", ex: "Bottom line: the client loves the design but wants the price by Friday." },
+        { ctx: "슬랙", en: "So the gist of it is ...", ko: "요지만 말하면…", nuance: "gist = 핵심 요지. 긴 메일을 읽지 않고 한 줄로 넘길 때", ex: "So the gist of it is they’ll sign if we cut the price by 10 percent." }
       ],
       bonus: "To put it simply, ... · Long story short, ... (짧게 말하면) · They want to know if ... (…인지 알고 싶어 함)",
       mistakes: "❌ They want that we send ... / They ask us that ... → ✅ They’re asking us to send ... / They want us to send ... · ❌ The email says that... 반복 → ✅ Just to recap, / The key takeaway is that...",
@@ -1031,6 +1072,10 @@ https://cafekate-maker.github.io/morning10/</textarea>
         { en: "We’re on track to launch by the end of the month.", ko: "이번 달 말 출시 일정에 맞게 가고 있어요", nuance: "ahead of schedule = 앞서 있음", ex: "We’re on track to launch by the end of the month." },
         { en: "We’re running about three days behind, but we’ll catch up by next week.", ko: "약 3일 지연됐지만 다음 주까지 만회할게요", nuance: "지연 + 대책", ex: "We’re running about three days behind." }
       ],
+      extras: [
+        { ctx: "임원 보고", en: "We’re tracking to finish by Friday.", ko: "금요일 마무리 예정으로 가고 있어요", nuance: "tracking to + 동사원형 = 계획대로 진행 중. 임원 보고에서 일정을 자신 있게 말할 때", ex: "We’re tracking to finish the pilot by Friday." },
+        { ctx: "슬랙", en: "We’re still waiting on legal for the final approval.", ko: "법무팀 최종 승인을 기다리고 있어요", nuance: "waiting on + 팀·사람 = 그쪽 회신을 기다리는 중. 지연 원인을 담담하게 짚을 때", ex: "We’re still waiting on legal for the final approval." }
+      ],
       bonus: "We’re almost there. (거의 다 됐어요) · We hit a small snag. (작은 문제가 생겼어요) · It’s taking a bit longer than expected.",
       mistakes: "⚠️ -teen / -ty 발음: fifteen(15)은 뒤에 강세, fifty(50)는 앞에 강세. 70은 seventy — seven의 -en을 살려서. · ❌ It is delayed 3 days. → ✅ We’re running about three days behind. / It’s delayed by three days.",
       steps: [
@@ -1059,6 +1104,10 @@ https://cafekate-maker.github.io/morning10/</textarea>
         { en: "Could you walk me through the process?", ko: "그 과정을 처음부터 설명해 주실 수 있나요?", nuance: "처음부터 차근차근 설명해 달라고 할 때", ex: "Could you walk me through the process?" },
         { en: "I’d appreciate it if you could send it by tomorrow.", ko: "내일까지 보내 주시면 감사하겠습니다", nuance: "격식 있는 요청 — I’d appreciate it if ...", ex: "I’d appreciate it if you could send it by tomorrow." }
       ],
+      extras: [
+        { ctx: "슬랙", en: "Would you be able to help me out with ...?", ko: "… 좀 도와주실 수 있어요?", nuance: "동료에게 부탁을 부드럽게 여는 말. with 뒤에 명사나 -ing", ex: "Would you be able to help me out with the numbers for the Q1 report?" },
+        { ctx: "이메일", en: "I’d love your take on ...", ko: "…에 대한 의견을 듣고 싶어요", nuance: "take = 의견·관점. 검토 부탁을 격식 있으면서 가깝게", ex: "I’d love your take on the draft before I send it to the client." }
+      ],
       bonus: "Do you have a minute to help me with something? · Could you take this one? (이거 맡아줄래요?) · Whenever you get a chance, ... (시간 될 때)",
       mistakes: "❌ Would you mind to take a look? → ✅ Would you mind taking a look? (mind + -ing) · ❌ I’ll appreciate it if ... → ✅ I’d appreciate it if ... · ❌ Explain me the process → ✅ Walk me through the process / Explain the process to me",
       steps: [
@@ -1086,6 +1135,10 @@ https://cafekate-maker.github.io/morning10/</textarea>
         { en: "How was your weekend?", ko: "주말 어땠어요?", nuance: "대답 뒤 How about you?로 되돌리기", ex: "How was your weekend? — Pretty good, thanks. How about you?" },
         { en: "That sounds great. How did that go?", ko: "좋았겠네요. 어떻게 됐어요?", nuance: "상대 말에 한 번 더 반응해 이어 묻기", ex: "That sounds great. How did that go?" },
         { en: "Before we wrap up, let’s go over the action items.", ko: "마무리 전에, 액션 아이템 정리하죠", nuance: "wrap up = 끝내다", ex: "Before we wrap up, let’s go over the action items." }
+      ],
+      extras: [
+        { ctx: "스몰토크", en: "How’s your week going?", ko: "이번 주는 좀 어때요?", nuance: "월요일엔 How was your weekend?, 주 중에는 How’s your week going?이 자연스러워요.", ex: "Morning! How’s your week going? — Busy, but good. How about you?" },
+        { ctx: "회의 마무리", en: "Let’s take that offline.", ko: "그 건은 따로 얘기하죠", nuance: "회의에서 길어지는 논의를 덮고 따로 이어 갈 때. circle back = 나중에 다시 얘기하다", ex: "Let’s take that offline and circle back on Monday." }
       ],
       bonus: "Any plans for the weekend? · Let’s touch base on Monday. (월요일에 다시 얘기하죠) · I’ll follow up after the meeting. (회의 끝나고 후속 조치할게요)",
       mistakes: "❌ I’m fine, thank you, and you? (교과서식) → ✅ Pretty good, thanks. How about you? / Can’t complain. · ⚠️ 스몰토크는 질문 하나 → 상대 대답에 한 번 더 반응까지만. 길게 가지 않아도 됩니다.",
@@ -1278,6 +1331,7 @@ https://cafekate-maker.github.io/morning10/</textarea>
   var activeTab = "today";
   var activeDay = 1;
   var openPatterns = {};
+  var openExtras = {};
   var canSpeak = !!(window.speechSynthesis && typeof window.SpeechSynthesisUtterance === "function");
   var speakingBtn = null;
 
@@ -1546,6 +1600,41 @@ https://cafekate-maker.github.io/morning10/</textarea>
       '</div>';
     }
 
+    var extraHtml = "";
+    for (var xi = 0; xi < day.extras.length; xi++) {
+      var xp = day.extras[xi];
+      var xKey = "e" + xi;
+      var xOpen = !!open[xKey];
+      extraHtml += '<div class="pattern pattern-extra' + (xOpen ? " is-open" : "") + '">' +
+        '<button type="button" class="pattern-head" data-pi="' + xKey + '" aria-expanded="' + (xOpen ? "true" : "false") + '" aria-controls="patbody-' + xKey + '">' +
+          '<span class="pattern-ctx">' + esc(xp.ctx) + '</span>' +
+          '<span class="pattern-en">' + esc(xp.en) + '</span>' +
+          CHEV_SVG +
+        '</button>' +
+        '<div class="pattern-body" id="patbody-' + xKey + '"' + (xOpen ? "" : " hidden") + '>' +
+          '<p class="pattern-ko">' + esc(xp.ko) + '</p>' +
+          '<p class="pattern-nuance">' + esc(xp.nuance) + '</p>' +
+          '<div class="pattern-ex"><span class="ex-label">' + esc(xp.ctx) + ' 예문</span><p class="ex-text">' + esc(xp.ex) + '</p></div>' +
+          listenBtnHtml(xp.ex) +
+        '</div>' +
+      '</div>';
+    }
+    var extrasOpen = !!openExtras[n];
+    var extrasHtml =
+      '<section class="block extras-block' + (extrasOpen ? " is-open" : "") + '" aria-label="실전 응용 2개 (선택)">' +
+        '<button type="button" class="extras-toggle" id="extrasToggle" aria-expanded="' + (extrasOpen ? "true" : "false") + '" aria-controls="extrasPanel">' +
+          '<span class="extras-toggle-main">' +
+            '<span class="extras-title">실전 응용 2개 <span class="extras-pill">선택</span></span>' +
+            '<span class="extras-sub">선택 · 슬랙·이메일·다른 직무 확장</span>' +
+          '</span>' +
+          CHEV_SVG +
+        '</button>' +
+        '<div class="extras-panel" id="extrasPanel"' + (extrasOpen ? "" : " hidden") + '>' +
+          '<p class="extras-note">핵심 3개가 입에 붙은 뒤에 골라 여는 2문장이에요. 슬랙·이메일·다른 직무 상황에 맞게 골라 쓰세요.</p>' +
+          '<div class="patterns">' + extraHtml + '</div>' +
+        '</div>' +
+      '</section>';
+
     var stepsHtml = "";
     for (var s = 0; s < day.steps.length; s++) { stepsHtml += '<li>' + esc(day.steps[s]) + '</li>'; }
     var fixesHtml = "";
@@ -1575,6 +1664,8 @@ https://cafekate-maker.github.io/morning10/</textarea>
             '<p class="extra-row"><span class="extra-k">흔한 실수</span><span>' + esc(day.mistakes) + '</span></p>' +
           '</div>' +
         '</section>' +
+
+        extrasHtml +
 
         '<section class="block" aria-labelledby="lblMission">' +
           '<h3 class="block-label" id="lblMission">오늘의 3분 미션</h3>' +
@@ -1637,6 +1728,20 @@ https://cafekate-maker.github.io/morning10/</textarea>
       });
     }
 
+    /* 실전 응용 2개 접기/펼치기 */
+    var xToggle = document.getElementById("extrasToggle");
+    if (xToggle) {
+      xToggle.addEventListener("click", function () {
+        var wasOpen = this.getAttribute("aria-expanded") === "true";
+        var panel = document.getElementById("extrasPanel");
+        var sec = this.parentNode;
+        this.setAttribute("aria-expanded", wasOpen ? "false" : "true");
+        if (panel) { panel.hidden = wasOpen; }
+        if (wasOpen) { sec.classList.remove("is-open"); } else { sec.classList.add("is-open"); }
+        openExtras[n] = !wasOpen;
+      });
+    }
+
     /* 예문 듣기 */
     var listens = view.querySelectorAll(".listen-btn");
     for (var lb = 0; lb < listens.length; lb++) {
@@ -1693,7 +1798,7 @@ https://cafekate-maker.github.io/morning10/</textarea>
     var rec = getDone(n);
     if (rec) {
       var sub = (n === DAYS.length)
-        ? "7일 완주! 회의에서 쓸 문장 21개를 끝까지 연습했어요."
+        ? "7일 완주! 핵심 21문장 + 응용 14문장을 끝까지 연습했어요."
         : ("잘했어요. 내일 Day " + (n + 1) + "로 이어가요.");
       area.innerHTML =
         '<div class="stamp-done">' +
