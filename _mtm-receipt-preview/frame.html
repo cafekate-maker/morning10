@@ -18,7 +18,7 @@
   }
   window.addEventListener('resize', fit);
   fit();
-  function load(src) { fit(); f.src = src; }
+  function load(src) { fit(); f.src = src + (src.indexOf('?') >= 0 ? '&' : '?') + 't=' + Date.now(); }
   window.loadPreview = load;
   load(q.get('src') || 'store-ocean.html');
 </script>
