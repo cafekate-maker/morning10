@@ -6316,14 +6316,19 @@ try{sessionStorage.setItem('tokyo_active_day','3');}catch(e){}
 (function(){
   var q = new URLSearchParams(location.search);
   var o = q.get('open');
-  if (!o) return;
+  var sc = q.get('scroll');
   setTimeout(function(){
     if (o === 'new') { var a = document.getElementById('addBtn'); if (a) a.click(); }
     if (o === 'edit' || o === 'editopen') {
       var b = document.querySelector('.receipt-edit-btn'); if (b) b.click();
       if (o === 'editopen') { var t = document.getElementById('editorMoreToggle'); if (t) t.click(); }
     }
-  }, 80);
+    if (sc) {
+      var m = /^receipt(\d+)$/.exec(sc);
+      if (m) { var els = document.querySelectorAll('.receipt-card'); var el = els[Number(m[1])]; if (el) window.scrollTo(0, el.getBoundingClientRect().top + window.pageYOffset - 70); }
+      else if (sc === 'list') { var l = document.getElementById('entryList'); if (l) window.scrollTo(0, l.getBoundingClientRect().top + window.pageYOffset - 60); }
+    }
+  }, 120);
 })();
 </script>
 </body>
