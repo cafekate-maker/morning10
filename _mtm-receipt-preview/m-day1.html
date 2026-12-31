@@ -2347,7 +2347,7 @@ html, body {
   letter-spacing: -0.01em; color: var(--ink); white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
-.receipt-amount.empty { font-family: var(--font-sans); font-size: 13px; font-weight: 600; color: var(--ink-3); }
+.receipt-amount.no-amount { font-family: var(--font-sans); font-size: 13px; font-weight: 600; color: var(--ink-3); }
 .receipt-media { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
 .receipt-thumb-btn {
   display: block; flex-shrink: 0; width: 62px; aspect-ratio: 3 / 4; padding: 0;
@@ -3591,7 +3591,7 @@ try{sessionStorage.setItem('tokyo_active_day','1');}catch(e){}
     place.textContent = placeText;
     row.appendChild(place);
     var amt = document.createElement("span");
-    amt.className = "receipt-amount" + (moneyStr ? "" : " empty");
+    amt.className = "receipt-amount" + (moneyStr ? "" : " no-amount");
     amt.textContent = moneyStr || "금액 없음";
     row.appendChild(amt);
     card.appendChild(row);
