@@ -18,7 +18,7 @@
   }
   window.addEventListener('resize', fit);
   fit();
-  function load(src) { fit(); f.src = src + (src.indexOf('?') >= 0 ? '&' : '?') + 't=' + Date.now(); }
+  function load(src) { fit(); var ex = []; ['open','scroll'].forEach(function (k) { if (q.get(k)) ex.push(k + '=' + encodeURIComponent(q.get(k))); }); ex.push('t=' + Date.now()); f.src = src + (src.indexOf('?') >= 0 ? '&' : '?') + ex.join('&'); }
   window.loadPreview = load;
   load(q.get('src') || 'store-ocean.html');
 </script>
